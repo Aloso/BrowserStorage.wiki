@@ -1,3 +1,25 @@
+## Serializing objects
+
+`localStorage`, `sessionStorage` and cookies have something in common: They can only store strings. So, to store other data, we need two functions for every data type we want to store: One function that **serializes** it (converts it to a string) and one that **deserializes** it (converts a string back to its original data type). This approach makes it theoretically possible to extend BrowserStorage with better data type support.
+
+There is only one problem: When we get a string and want to deserialize it, how do we know what data type it is supposed to be?
+
+For this, BrowserStorage prepends every serialized string with one unique, identifying character. The best choice for these characters are ASCII characters, especially numbers and letters from the english alphabet, to save space in cookie strings. `%` is a bad choice (you will understand this when you read on).
+
+For example, booleans are stored as `"1"` and `"0"`. If the unique character for booleans is `"a"`, `true` becomes `"a1"` and `false` becomes `"a0"`.
+
+Currently, the following types can be (de)serialized:
+
+* `String`
+* `Number`
+* `Boolean`
+* `Object` (using `JSON.parse()` and `JSON.stringify()`)
+* `Date` (by converting it to a UNIX timestamp)
+
+`obj.constructor` is used to find out the type of a value. Before that, we have to check if `obj` is `null` or `undefined`, because these values do not have a `constructor`.
+
+## Storing strings
+
 Every BrowserStorage object uses only ONE `localStorage`/`sessionStorage` item or cookie. This has many advantages:
 
 * If BrowserStorage uses cookies, all values have the same expiration date, so you can be sure that the data is always in a valid state.
