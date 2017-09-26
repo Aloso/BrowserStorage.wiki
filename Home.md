@@ -1,6 +1,6 @@
 # BrowserStorage WIKI
 
-<table><tr><td style="padding-top: 0; padding-botto: 0">
+<table><tr><td>
 <h3>Table of Contents</h3>
 
 * [BrowserStorage](#browserstorage)
@@ -14,6 +14,8 @@
 * [BrowserStorage.set](#browserstorageset)
 * [BrowserStorage.remove](#browserstorageremove)
 * [BrowserStorage.clear](#browserstorageclear)
+* [BrowserStorage.addListener](#browserstorageaddlistener)
+* [BrowserStorage.removeListener](#browserstorageremovelistener)
 
 </td></tr></table>
 
@@ -181,5 +183,29 @@ BrowserStorage.clear()
 Removes all values from the storage by deleting the item/cookie altogether.
 
 This function triggers a BrowserStorage event in different browser tabs.
+
+Returns: The BrowserStorage itself
+
+
+### BrowserStorage.addListener
+```javascript
+BrowserStorage.addListener(callback: function(event))
+```
+Adds a function to the event listeners that are called when the storage is modified in a different browser tab.
+
+Arguments:
+* `callback` - this function is called every time the storage is modified from a different browser tab.
+
+Returns: The BrowserStorage itself
+
+
+### BrowserStorage.removeListener
+```javascript
+BrowserStorage.removeListener(callback: function(event))
+```
+Removes a function from the event listeners that are called when the storage is modified in a different browser tab. If it isn't part of the list, nothing happens.
+
+Arguments:
+* `callback` - this function is **no longer** called every time the storage is modified from a different browser tab.
 
 Returns: The BrowserStorage itself
