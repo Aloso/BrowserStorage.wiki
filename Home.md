@@ -10,6 +10,8 @@
 * [BrowserStorage.getOrElse](#browserstoragegetorelse)
 * [BrowserStorage.forEach](#browserstorageforeach)
 * [BrowserStorage.contains](#browserstoragecontains)
+* [BrowserStorage.length](#browserstoragelength)
+* [BrowserStorage.isEmpty](#browserstorageisempty)
 
 -------------------------
 
@@ -118,3 +120,12 @@ Arguments:
 * `disableCache` - **optional**. If true, the internal cache is updated.
 
 Returns: the number of entries in the storage
+
+### BrowserStorage.isEmpty
+```javascript
+BrowserStorage.isEmpty(disableCache: boolean)
+```
+Arguments:
+* `disableCache` - **optional**. If true, the internal cache is updated.
+
+Returns: `true` if the storage is empty, otherwise `false`
