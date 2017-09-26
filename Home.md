@@ -16,6 +16,7 @@ There are **two versions** of the function:
   Arguments:
   * `label` - this is the name of the `localStorage`/`sessionStorage`/cookie entry used by this BrowserStorage instance.
   * `deleteWhenBrowserCloses` - **optional**. If `true`, `sessionStorage` or a session cookie is used. Otherwise, `localStorage` or a cookie with an expiration date 365 days in the future is used.
+  Returns: A `BrowserStorage` object
 
 * Compression mode:
   ```javascript
@@ -35,4 +36,66 @@ There are **two versions** of the function:
   * `deleteWhenBrowserCloses` - see above.
   * `compressor` - a function that takes a string as argument and returns a string.
   * `decompressor` - a function that takes a string as argument and returns a string.
+  Returns: A `BrowserStorage` object
 
+### BrowserStorage.get
+```javascript
+BrowserStorage.get(key: string,
+                   disableCache: boolean)
+```
+Arguments:
+* `key` - the name of the variable to be returned
+* `disableCache` - **optional**. If true, the internal cache is updated.
+Returns: A stored value. If the value doesn't exist, `null` is returned.
+
+### BrowserStorage.getOrDefault
+```javascript
+BrowserStorage.getOrDefault(key: string,
+                            defaultVal: *,
+                            disableCache: boolean)
+```
+Arguments:
+* `key` - the name of the variable to be returned
+* `defaultVal` - a default value
+* `disableCache` - **optional**. If true, the internal cache is updated.
+Returns: A stored value. If the value doesn't exist, `defaultVal` is returned
+
+### BrowserStorage.getOrElse
+```javascript
+BrowserStorage.getOrElse(key: string,
+                         callback: function(key),
+                         disableCache: boolean)
+```
+Arguments:
+* `key` - the name of the variable to be returned
+* `callback` - a function
+* `disableCache` - **optional**. If true, the internal cache is updated.
+Returns: A stored value. If the value doesn't exist, `undefined` is returned and `callback` is called with `key` as its only argument.
+
+### BrowserStorage.forEach
+```javascript
+BrowserStorage.forEach(callback: function(key, value),
+                       disableCache: boolean)
+```
+Arguments:
+* `callback` - this function is called once for each storage entry.
+* `disableCache` - **optional**. If true, the internal cache is updated.
+Returns: The BrowserStorage itself
+
+### BrowserStorage.contains
+```javascript
+BrowserStorage.contains(key: string,
+                        disableCache: boolean)
+```
+Arguments:
+* `key` - the name of the variable to be looked up
+* `disableCache` - **optional**. If true, the internal cache is updated.
+Returns: `true` if the value exists, otherwise `false`
+
+### BrowserStorage.length
+```javascript
+BrowserStorage.length(disableCache: boolean)
+```
+Arguments:
+* `disableCache` - **optional**. If true, the internal cache is updated.
+Returns: the number of entries in the storage
