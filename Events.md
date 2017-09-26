@@ -29,20 +29,13 @@ If this is an issue, all of these functions offer an additional, optional argume
 var importantVal = storage.getOrDefault("foo", defaultVal, true);
 ```
 
-With this, you can ensure shorter reaction times:
+You can reduce the delay until which the cache gets updated:
 
 ```javascript
 setInterval(function() {
   // update cache, discard result of the function
   storage.contains("", true);
-}, 50);
+}, 50); // 20x every second!
 ```
 
-Note that if you do that, you don't receive most of the storage events. A better approach would be:
-
-```javascript
-setInterval(function() {
-  storage.contains("", true);
-  updateMyView(); // if there were changes, display them on the website
-}, 50);
-```
+However, this is not recommended because with this script, the **event listeners aren't called** when the storage is changed in another tab.
