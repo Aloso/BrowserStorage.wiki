@@ -1,11 +1,11 @@
-# BrowserStorage WIKI
+# BrowserStorage API Reference
 
 <table><tr><td>
 <h3>Table of Contents</h3>
 
 * [BrowserStorage](#browserstorage)
-  * [Normal version](#normalversion)
-  * [Compression version](#compressionversion)
+  * [Normal version](#normal-version)
+  * [Compression version](#compression-version)
 * [BrowserStorage.get](#browserstorageget)
 * [BrowserStorage.getOrDefault](#browserstoragegetordefault)
 * [BrowserStorage.getOrElse](#browserstoragegetorelse)
@@ -21,11 +21,11 @@
 
 </td></tr></table>
 
-### BrowserStorage
+## BrowserStorage
 
 There are **two versions** of the function:
 
-#### Normal version
+### Normal version
 ```javascript
 BrowserStorage(label: string,
                deleteWhenBrowserCloses: boolean)
@@ -38,7 +38,7 @@ Arguments:
 
 Returns: A `BrowserStorage` object
 
-#### Compression version:
+### Compression version
 ```javascript
 BrowserStorage(label: string,
                deleteWhenBrowserCloses: boolean,
@@ -60,7 +60,7 @@ Arguments:
 Returns: A `BrowserStorage` object
 
 
-### BrowserStorage.get
+## BrowserStorage.get
 ```javascript
 BrowserStorage.get(key: string,
                    disableCache: boolean)
@@ -72,7 +72,7 @@ Arguments:
 Returns: A stored value. If the value doesn't exist, `null` is returned.
 
 
-### BrowserStorage.getOrDefault
+## BrowserStorage.getOrDefault
 ```javascript
 BrowserStorage.getOrDefault(key: string,
                             defaultVal: *,
@@ -86,7 +86,7 @@ Arguments:
 Returns: A stored value. If the value doesn't exist, `defaultVal` is returned
 
 
-### BrowserStorage.getOrElse
+## BrowserStorage.getOrElse
 ```javascript
 BrowserStorage.getOrElse(key: string,
                          callback: function(key),
@@ -100,7 +100,7 @@ Arguments:
 Returns: A stored value. If the value doesn't exist, `undefined` is returned and `callback` is called with `key` as its only argument.
 
 
-### BrowserStorage.forEach
+## BrowserStorage.forEach
 ```javascript
 BrowserStorage.forEach(callback: function(key, value),
                        disableCache: boolean)
@@ -112,7 +112,7 @@ Arguments:
 Returns: The BrowserStorage itself
 
 
-### BrowserStorage.contains
+## BrowserStorage.contains
 ```javascript
 BrowserStorage.contains(key: string,
                         disableCache: boolean)
@@ -124,7 +124,7 @@ Arguments:
 Returns: `true` if the value exists, otherwise `false`
 
 
-### BrowserStorage.length
+## BrowserStorage.length
 ```javascript
 BrowserStorage.length(disableCache: boolean)
 ```
@@ -134,7 +134,7 @@ Arguments:
 Returns: the number of entries in the storage
 
 
-### BrowserStorage.isEmpty
+## BrowserStorage.isEmpty
 ```javascript
 BrowserStorage.isEmpty(disableCache: boolean)
 ```
@@ -144,7 +144,7 @@ Arguments:
 Returns: `true` if the storage is empty, otherwise `false`
 
 
-### BrowserStorage.set
+## BrowserStorage.set
 ```javascript
 BrowserStorage.set(key: string,
                    value: *)
@@ -162,7 +162,7 @@ Arguments:
 Returns: The BrowserStorage itself
 
 
-### BrowserStorage.remove
+## BrowserStorage.remove
 ```javascript
 BrowserStorage.remove(key: string)
 ```
@@ -178,7 +178,7 @@ Arguments:
 Returns: The BrowserStorage itself
 
 
-### BrowserStorage.clear
+## BrowserStorage.clear
 ```javascript
 BrowserStorage.clear()
 ```
@@ -189,7 +189,7 @@ This function triggers a BrowserStorage event in different browser tabs.
 Returns: The BrowserStorage itself
 
 
-### BrowserStorage.addListener
+## BrowserStorage.addListener
 ```javascript
 BrowserStorage.addListener(callback: function(event))
 ```
@@ -201,7 +201,7 @@ Arguments:
 Returns: The BrowserStorage itself
 
 
-### BrowserStorage.removeListener
+## BrowserStorage.removeListener
 ```javascript
 BrowserStorage.removeListener(callback: function(event))
 ```
