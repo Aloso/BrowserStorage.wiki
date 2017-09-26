@@ -1,6 +1,6 @@
 # BrowserStorage WIKI
 
--------------------------
+--------------------------
 ## Table of Contents
 
 * [BrowserStorage](#browserstorage)
@@ -11,7 +11,10 @@
 * [BrowserStorage.contains](#browserstoragecontains)
 * [BrowserStorage.length](#browserstoragelength)
 * [BrowserStorage.isEmpty](#browserstorageisempty)
--------------------------
+* [BrowserStorage.set](#browserstorageset)
+* [BrowserStorage.remove](#browserstorageremove)
+* [BrowserStorage.clear](#browserstorageclear)
+--------------------------
 
 ### BrowserStorage
 
@@ -51,6 +54,7 @@ There are **two versions** of the function:
   
   Returns: A `BrowserStorage` object
 
+
 ### BrowserStorage.get
 ```javascript
 BrowserStorage.get(key: string,
@@ -61,6 +65,7 @@ Arguments:
 * `disableCache` - **optional**. If true, the internal cache is updated.
 
 Returns: A stored value. If the value doesn't exist, `null` is returned.
+
 
 ### BrowserStorage.getOrDefault
 ```javascript
@@ -75,6 +80,7 @@ Arguments:
 
 Returns: A stored value. If the value doesn't exist, `defaultVal` is returned
 
+
 ### BrowserStorage.getOrElse
 ```javascript
 BrowserStorage.getOrElse(key: string,
@@ -88,6 +94,7 @@ Arguments:
 
 Returns: A stored value. If the value doesn't exist, `undefined` is returned and `callback` is called with `key` as its only argument.
 
+
 ### BrowserStorage.forEach
 ```javascript
 BrowserStorage.forEach(callback: function(key, value),
@@ -98,6 +105,7 @@ Arguments:
 * `disableCache` - **optional**. If true, the internal cache is updated.
 
 Returns: The BrowserStorage itself
+
 
 ### BrowserStorage.contains
 ```javascript
@@ -110,6 +118,7 @@ Arguments:
 
 Returns: `true` if the value exists, otherwise `false`
 
+
 ### BrowserStorage.length
 ```javascript
 BrowserStorage.length(disableCache: boolean)
@@ -119,6 +128,7 @@ Arguments:
 
 Returns: the number of entries in the storage
 
+
 ### BrowserStorage.isEmpty
 ```javascript
 BrowserStorage.isEmpty(disableCache: boolean)
@@ -127,3 +137,48 @@ Arguments:
 * `disableCache` - **optional**. If true, the internal cache is updated.
 
 Returns: `true` if the storage is empty, otherwise `false`
+
+
+### BrowserStorage.set
+```javascript
+BrowserStorage.set(key: string,
+                   value: *)
+```
+Defines a value in the storage. The value can be accessed via the `key`. If the key already exists, it is overwritten.
+
+This function triggers a BrowserStorage event in different browser tabs.
+
+This function _always_ updates the cache to prevent data loss due to concurrent modifications.
+
+Arguments:
+* `key` - the name of the variable
+* `value` - the value of the variable
+
+Returns: The BrowserStorage itself
+
+
+### BrowserStorage.remove
+```javascript
+BrowserStorage.remove(key: string)
+```
+Removes a value from the storage. If the key doesn't exist, nothing happens.
+
+This function triggers a BrowserStorage event in different browser tabs.
+
+This function _always_ updates the cache to prevent data loss due to concurrent modifications.
+
+Arguments:
+* `key` - the name of the variable
+
+Returns: The BrowserStorage itself
+
+
+### BrowserStorage.clear
+```javascript
+BrowserStorage.clear()
+```
+Removes all values from the storage by deleting the item/cookie altogether.
+
+This function triggers a BrowserStorage event in different browser tabs.
+
+Returns: The BrowserStorage itself
