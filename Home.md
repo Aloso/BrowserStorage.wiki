@@ -1,6 +1,6 @@
 # BrowserStorage WIKI
 
-<table style="padding-top: 0"><tr><td>
+<table><tr><td style="padding-top: 0; padding-botto: 0">
 <h3>Table of Contents</h3>
 
 * [BrowserStorage](#browserstorage)
