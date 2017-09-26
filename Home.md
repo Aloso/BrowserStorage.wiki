@@ -1,7 +1,7 @@
 # BrowserStorage WIKI
 
 <table><tr><td>
-## Table of Contents
+<h2>Table of Contents</h2>
 
 * [BrowserStorage](#browserstorage)
 * [BrowserStorage.get](#browserstorageget)
