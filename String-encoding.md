@@ -6,7 +6,7 @@ There is only one problem: When we get a string and want to deserialize it, how 
 
 For this, BrowserStorage prepends every serialized string with one unique, identifying character. The best choice for these characters are ASCII characters, especially numbers and letters from the english alphabet, to save space in cookie strings. `%` is a bad choice (you will understand this when you read on).
 
-For example, booleans are stored as `"1"` and `"0"`. If the unique character for booleans is `"a"`, `true` becomes `"a1"` and `false` becomes `"a0"`.
+For example, booleans are stored as `"true"` and `"false"`. If the unique character for booleans is `"b"`, `true` becomes `"btrue"` and `false` becomes `"bfalse"`.
 
 Currently, the following types can be (de)serialized:
 
