@@ -2,19 +2,19 @@
 
 <table><tr><td>
 <h3>Table of Contents</h3>
-<ul>
-<li>[BrowserStorage](#browserstorage)
-<li>[BrowserStorage.get](#browserstorageget)
-<li>[BrowserStorage.getOrDefault](#browserstoragegetordefault)
-<li>[BrowserStorage.getOrElse](#browserstoragegetorelse)
-<li>[BrowserStorage.forEach](#browserstorageforeach)
-<li>[BrowserStorage.contains](#browserstoragecontains)
-<li>[BrowserStorage.length](#browserstoragelength)
-<li>[BrowserStorage.isEmpty](#browserstorageisempty)
-<li>[BrowserStorage.set](#browserstorageset)
-<li>[BrowserStorage.remove](#browserstorageremove)
-<li>[BrowserStorage.clear](#browserstorageclear)
-</ul>
+
+* [BrowserStorage](#browserstorage)
+* [BrowserStorage.get](#browserstorageget)
+* [BrowserStorage.getOrDefault](#browserstoragegetordefault)
+* [BrowserStorage.getOrElse](#browserstoragegetorelse)
+* [BrowserStorage.forEach](#browserstorageforeach)
+* [BrowserStorage.contains](#browserstoragecontains)
+* [BrowserStorage.length](#browserstoragelength)
+* [BrowserStorage.isEmpty](#browserstorageisempty)
+* [BrowserStorage.set](#browserstorageset)
+* [BrowserStorage.remove](#browserstorageremove)
+* [BrowserStorage.clear](#browserstorageclear)
+
 </td></tr></table>
 
 ### BrowserStorage
