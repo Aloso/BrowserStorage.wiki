@@ -1,6 +1,6 @@
 # BrowserStorage WIKI
 
---------------------------
+<table><tr><td>
 ## Table of Contents
 
 * [BrowserStorage](#browserstorage)
@@ -14,7 +14,7 @@
 * [BrowserStorage.set](#browserstorageset)
 * [BrowserStorage.remove](#browserstorageremove)
 * [BrowserStorage.clear](#browserstorageclear)
---------------------------
+</td></tr></table>
 
 ### BrowserStorage
 
