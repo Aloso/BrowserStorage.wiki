@@ -2,7 +2,14 @@
 
 ## API Reference
 
-### BrowserStorage
+### Table of Contents
+
+* [BrowserStorage](#BrowserStorage)
+* [BrowserStorage.get](#get)
+
+-------------------------
+
+### <a name="BrowserStorage">BrowserStorage</a>
 
 There are **two versions** of the function:
 
@@ -40,7 +47,7 @@ There are **two versions** of the function:
   
   Returns: A `BrowserStorage` object
 
-### BrowserStorage.get
+### <a name="get">BrowserStorage.get</a>
 ```javascript
 BrowserStorage.get(key: string,
                    disableCache: boolean)
