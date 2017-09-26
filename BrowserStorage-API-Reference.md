@@ -1,5 +1,3 @@
-# BrowserStorage API Reference
-
 <table><tr><td>
 <h3>Table of Contents</h3>
 
