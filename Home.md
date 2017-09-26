@@ -1,8 +1,7 @@
 # BrowserStorage WIKI
 
-## API Reference
-
-### Table of Contents
+-------------------------
+## Table of Contents
 
 * [BrowserStorage](#browserstorage)
 * [BrowserStorage.get](#browserstorageget)
@@ -12,7 +11,6 @@
 * [BrowserStorage.contains](#browserstoragecontains)
 * [BrowserStorage.length](#browserstoragelength)
 * [BrowserStorage.isEmpty](#browserstorageisempty)
-
 -------------------------
 
 ### BrowserStorage
