@@ -4,12 +4,16 @@
 
 ### Table of Contents
 
-* [BrowserStorage](#BrowserStorage)
-* [BrowserStorage.get](#get)
+* [BrowserStorage](#browserstorage)
+* [BrowserStorage.get](#browserstorageget)
+* [BrowserStorage.getOrDefault](#browserstoragegetordefault)
+* [BrowserStorage.getOrElse](#browserstoragegetorelse)
+* [BrowserStorage.forEach](#browserstorageforeach)
+* [BrowserStorage.contains](#browserstoragecontains)
 
 -------------------------
 
-### <a name="BrowserStorage">BrowserStorage</a>
+### BrowserStorage
 
 There are **two versions** of the function:
 
@@ -47,7 +51,7 @@ There are **two versions** of the function:
   
   Returns: A `BrowserStorage` object
 
-### <a name="get">BrowserStorage.get</a>
+### BrowserStorage.get
 ```javascript
 BrowserStorage.get(key: string,
                    disableCache: boolean)
