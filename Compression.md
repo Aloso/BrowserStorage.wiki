@@ -19,5 +19,5 @@ In order to use this, we have to include the right BrowserStorage version and lz
 
 Notes:
 
-* Compression is disabled in cookie mode. Reason: strings that are saved as cookie are encoded with `encodeURIComponent` to prevent errors due to character encoding. However, this cancels out the compression.
-* In compression mode, BrowserStorage can detect whether or not an already existing storage item is compressed or not. This makes it possible to switch to compression mode while preserving existing data. However, this feature is disabled when BrowserStorage is used with a compression library other than LZString.
+* Compression is **disabled in cookie mode**. Reason: strings that are saved as cookie are encoded with `encodeURIComponent` to prevent errors due to character encoding. However, this cancels out the compression.
+* In compression mode, BrowserStorage can **detect whether or not an already existing storage item is compressed** or not. This makes it possible to switch to compression mode while preserving existing data. However, this feature is disabled when BrowserStorage is used with a compression library other than LZString.
