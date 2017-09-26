@@ -15,6 +15,8 @@ Currently, the following types can be (de)serialized:
 * `Boolean`
 * `Object` (using `JSON.parse()` and `JSON.stringify()`)
 * `Date` (by converting it to a UNIX timestamp)
+* `undefined`
+* `null` (technically, it's not a type)
 
 `obj.constructor` is used to find out the type of a value. Before that, we have to check if `obj` is `null` or `undefined`, because these values do not have a `constructor`.
 
