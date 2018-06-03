@@ -16,6 +16,7 @@
 * [BrowserStorage.clear](#browserstorageclear)
 * [BrowserStorage.addListener](#browserstorageaddlistener)
 * [BrowserStorage.removeListener](#browserstorageremovelistener)
+* [BrowserStorage.addType](#browserstorageaddtype)
 
 </td></tr></table>
 
@@ -189,9 +190,11 @@ Returns: The BrowserStorage itself
 
 ## BrowserStorage.addListener
 ```javascript
-BrowserStorage.addListener(callback: function(event))
+BrowserStorage.addListener(callback: function(event: StorageEvent))
 ```
 Adds a function to the event listeners that are called when the storage is modified in a different browser tab.
+
+If the cookie fallback is used, event listeners are called with a delay of up to 500 msec. and without an `Event` object.
 
 Arguments:
 * `callback` - this function is called every time the storage is modified from a different browser tab.
@@ -201,11 +204,29 @@ Returns: The BrowserStorage itself
 
 ## BrowserStorage.removeListener
 ```javascript
-BrowserStorage.removeListener(callback: function(event))
+BrowserStorage.removeListener(callback: function(event: StorageEvent))
 ```
 Removes a function from the event listeners that are called when the storage is modified in a different browser tab. If it isn't part of the list, nothing happens.
 
 Arguments:
 * `callback` - this function is **no longer** called every time the storage is modified from a different browser tab.
+
+Returns: The BrowserStorage itself
+
+
+## BrowserStorage.addType
+```javascript
+BrowserStorage.addType(identifier: int,
+                       type: Function,
+                       serialize: function(T): string,
+                       deserialize: function(string): T)
+```
+Enable type `T` to be (de)serialized by this storage object.
+
+Arguments:
+* `identifier` - a unique integer >= 50.  If you change the string representation of the type, you should also change this number to avoid conflicts.
+* `type` - the constructor function of the type. A storage object can **not** store different types with the same name.
+* `serialize` - a function that returns the string representation of the object.
+* `deserialize` - a function that returns the original object when given its string representation
 
 Returns: The BrowserStorage itself
