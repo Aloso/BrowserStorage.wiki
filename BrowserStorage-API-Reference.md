@@ -66,7 +66,8 @@ BrowserStorage.get(key: string,
 ```
 Arguments:
 * `key` - the name of the variable to be returned
-* `disableCache` - **optional**. If true, the internal cache is updated.
+* `disableCache` - if true, the internal cache is updated.
+    * default value: `false`
 
 Returns: A stored value. If the value doesn't exist, `null` is returned.
 
@@ -80,7 +81,8 @@ BrowserStorage.getOrDefault(key: string,
 Arguments:
 * `key` - the name of the variable to be returned
 * `defaultVal` - a default value
-* `disableCache` - **optional**. If true, the internal cache is updated.
+* `disableCache` - if true, the internal cache is updated.
+    * default value: `false`
 
 Returns: A stored value. If the value doesn't exist, `defaultVal` is returned
 
@@ -94,7 +96,8 @@ BrowserStorage.getOrElse(key: string,
 Arguments:
 * `key` - the name of the variable to be returned
 * `callback` - a function
-* `disableCache` - **optional**. If true, the internal cache is updated.
+* `disableCache` - if true, the internal cache is updated.
+    * default value: `false`
 
 Returns: A stored value. If the value doesn't exist, `undefined` is returned and `callback` is called with `key` as its only argument.
 
@@ -106,7 +109,8 @@ BrowserStorage.forEach(callback: function(key, value),
 ```
 Arguments:
 * `callback` - this function is called once for each storage entry.
-* `disableCache` - **optional**. If true, the internal cache is updated.
+* `disableCache` - if true, the internal cache is updated.
+    * default value: `false`
 
 Returns: The BrowserStorage itself
 
@@ -118,7 +122,8 @@ BrowserStorage.contains(key: string,
 ```
 Arguments:
 * `key` - the name of the variable to be looked up
-* `disableCache` - **optional**. If true, the internal cache is updated.
+* `disableCache` - if true, the internal cache is updated.
+    * default value: `false`
 
 Returns: `true` if the value exists, otherwise `false`
 
@@ -128,7 +133,8 @@ Returns: `true` if the value exists, otherwise `false`
 BrowserStorage.length(disableCache: boolean)
 ```
 Arguments:
-* `disableCache` - **optional**. If true, the internal cache is updated.
+* `disableCache` - if true, the internal cache is updated.
+    * default value: `false`
 
 Returns: the number of entries in the storage
 
@@ -138,7 +144,8 @@ Returns: the number of entries in the storage
 BrowserStorage.isEmpty(disableCache: boolean)
 ```
 Arguments:
-* `disableCache` - **optional**. If true, the internal cache is updated.
+* `disableCache` - if true, the internal cache is updated.
+    * default value: `false`
 
 Returns: `true` if the storage is empty, otherwise `false`
 
